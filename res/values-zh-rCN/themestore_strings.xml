@@ -130,7 +130,7 @@
     <plurals name="themestore_emoji_apps_done">
         <item quantity="other">已替换应用数据内 %1$d 个表情字体。使用可下载表情的应用现在将回退为系统表情。</item>
     </plurals>
-    <string name="themestore_emoji_footer">表情样式从 crDroid 主题仓库下载并保存在本机，可直接切换，无需重复下载。你也可以自行添加不超过 128MB 的 TTF 表情字体，例如取自表情 Magisk 模块（system/fonts/NotoColorEmoji.ttf）。当前字体缺失的表情，仍会使用系统表情兜底。</string>
+    <string name="themestore_emoji_footer">表情样式从 Synkaeon 主题仓库下载并保存在本机，可直接切换，无需重复下载。你也可以自行添加不超过 128MB 的 TTF 表情字体，例如取自表情 Magisk 模块（system/fonts/NotoColorEmoji.ttf）。当前字体缺失的表情，仍会使用系统表情兜底。</string>
     <string name="themestore_emoji_error_title">无法更改表情</string>
     <string name="themestore_emoji_error_invalid_file">该文件不是系统可用的表情字体，请选择不超过 128MB、包含彩色表情的 TTF 字体。</string>
     <string name="themestore_emoji_error_not_installed">请先安装自定义表情字体。</string>
@@ -162,33 +162,33 @@
     <!-- Signal icons -->
     <string name="themestore_signal_title">信号图标样式</string>
     <string name="themestore_signal_current">当前信号图标</string>
-    <string name="themestore_signal_footer">信号图标样式会更改状态栏和快捷设置里的移动网络信号格。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
+    <string name="themestore_signal_footer">信号图标样式会更改状态栏和快捷设置里的移动网络信号格。样式来自 Synkaeon 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi 图标样式</string>
     <string name="themestore_wifi_current">当前 Wi‑Fi 图标</string>
-    <string name="themestore_wifi_footer">Wi‑Fi 图标样式会更改状态栏和快捷设置中的 Wi‑Fi 信号图标。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
+    <string name="themestore_wifi_footer">Wi‑Fi 图标样式会更改状态栏和快捷设置中的 Wi‑Fi 信号图标。样式来自 Synkaeon 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">图标包</string>
     <string name="themestore_iconpack_current">当前图标包</string>
-    <string name="themestore_iconpack_footer">图标包会更改快捷设置、状态栏和设置内的系统图标。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装图标包可将其移除。</string>
+    <string name="themestore_iconpack_footer">图标包会更改快捷设置、状态栏和设置内的系统图标。样式来自 Synkaeon 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装图标包可将其移除。</string>
     <!-- Battery styles -->
     <string name="themestore_battery_title">电池图标主题</string>
     <string name="themestore_battery_current">当前电池图标</string>
-    <string name="themestore_battery_footer">电池图标主题会重绘状态栏电池图标。启用后，它将替代状态栏设置里选择的电池样式。主题来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装主题可将其移除。</string>
+    <string name="themestore_battery_footer">电池图标主题会重绘状态栏电池图标。启用后，它将替代状态栏设置里选择的电池样式。主题来自 Synkaeon 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装主题可将其移除。</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">充电动画</string>
     <string name="themestore_charging_current">当前充电动画</string>
-    <string name="themestore_charging_footer">插入充电器时会播放充电动画。动画来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装动画可将其移除。</string>
+    <string name="themestore_charging_footer">插入充电器时会播放充电动画。动画来自 Synkaeon 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装动画可将其移除。</string>
     <!-- Back gestures -->
     <string name="themestore_backgesture_title">返回手势箭头样式</string>
     <string name="themestore_backgesture_current">当前箭头样式</string>
-    <string name="themestore_backgesture_footer">箭头样式修改从屏幕边缘侧滑返回时显示的箭头。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
+    <string name="themestore_backgesture_footer">箭头样式修改从屏幕边缘侧滑返回时显示的箭头。样式来自 Synkaeon 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
     <!-- UDFPS icons -->
     <string name="themestore_udfps_icon_title">指纹图标</string>
     <string name="themestore_udfps_icon_current">当前指纹图标</string>
-    <string name="themestore_udfps_icon_footer">指纹图标用于替换屏下指纹传感器上方显示的图标。图标来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装图标可将其移除。</string>
+    <string name="themestore_udfps_icon_footer">指纹图标用于替换屏下指纹传感器上方显示的图标。图标来自 Synkaeon 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装图标可将其移除。</string>
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">指纹动画</string>
     <string name="themestore_udfps_animation_current">当前指纹动画</string>
-    <string name="themestore_udfps_animation_footer">锁屏上识别指纹时，指纹动画会在屏下指纹传感器周围播放。下载动画即可预览，点击预览画面播放。动画来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装动画可将其移除。</string>
+    <string name="themestore_udfps_animation_footer">锁屏上识别指纹时，指纹动画会在屏下指纹传感器周围播放。下载动画即可预览，点击预览画面播放。动画来自 Synkaeon 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装动画可将其移除。</string>
 </resources>

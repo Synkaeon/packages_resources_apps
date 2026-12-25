@@ -132,7 +132,7 @@
         <item quantity="one">Replaced %1$d emoji font in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
         <item quantity="other">Replaced %1$d emoji fonts in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
     </plurals>
-    <string name="themestore_emoji_footer">Emoji styles are downloaded from crDroid\'s theme repository and kept on the device, so you can switch between them without downloading again. You can also add your own .ttf emoji font of up to 128 MB, for example from an emoji Magisk module (system/fonts/NotoColorEmoji.ttf). Any emoji a font lacks still come from the system emoji.</string>
+    <string name="themestore_emoji_footer">Emoji styles are downloaded from Synkaeon\'s theme repository and kept on the device, so you can switch between them without downloading again. You can also add your own .ttf emoji font of up to 128 MB, for example from an emoji Magisk module (system/fonts/NotoColorEmoji.ttf). Any emoji a font lacks still come from the system emoji.</string>
     <string name="themestore_emoji_error_title">Couldn\'t change the emoji</string>
     <string name="themestore_emoji_error_invalid_file">This file isn\'t an emoji font the system can use. Choose a .ttf font of up to 128 MB that contains color emoji.</string>
     <string name="themestore_emoji_error_not_installed">Install a custom emoji font first.</string>
@@ -164,33 +164,33 @@
     <!-- Signal icons -->
     <string name="themestore_signal_title">Signal icon style</string>
     <string name="themestore_signal_current">Current signal icons</string>
-    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi icon style</string>
     <string name="themestore_wifi_current">Current Wi-Fi icons</string>
-    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Ikonpakke</string>
     <string name="themestore_iconpack_current">Current icon pack</string>
-    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
     <!-- Battery styles -->
     <string name="themestore_battery_title">Battery icon theme</string>
     <string name="themestore_battery_current">Current battery icon</string>
-    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Opladningsanimation</string>
     <string name="themestore_charging_current">Current charging animation</string>
-    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
     <!-- Back gestures -->
     <string name="themestore_backgesture_title">Back gesture arrow style</string>
     <string name="themestore_backgesture_current">Current arrow style</string>
-    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- UDFPS icons -->
     <string name="themestore_udfps_icon_title">Fingerprint icon</string>
     <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
-    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">Fingerprint animation</string>
     <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
 </resources>

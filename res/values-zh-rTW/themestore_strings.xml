@@ -130,7 +130,7 @@
     <plurals name="themestore_emoji_apps_done">
         <item quantity="other">已取代應用程式資料中的 %1$d 個 Emoji 字型。使用可下載 Emoji 的應用程式現在會回退到系統 Emoji。</item>
     </plurals>
-    <string name="themestore_emoji_footer">Emoji 樣式從 crDroid 的主題儲存庫下載並保留在裝置上，因此你可以在它們之間切換而無需再次下載。你也可以新增自己的最多 128 MB 的 .ttf emoji 字型，例如來自 emoji Magisk 模組（system/fonts/NotoColorEmoji.ttf）。字型缺少的任何 emoji 仍然來自系統 emoji。</string>
+    <string name="themestore_emoji_footer">Emoji 樣式從 Synkaeon 的主題儲存庫下載並保留在裝置上，因此你可以在它們之間切換而無需再次下載。你也可以新增自己的最多 128 MB 的 .ttf emoji 字型，例如來自 emoji Magisk 模組（system/fonts/NotoColorEmoji.ttf）。字型缺少的任何 emoji 仍然來自系統 emoji。</string>
     <string name="themestore_emoji_error_title">無法變更 Emoji</string>
     <string name="themestore_emoji_error_invalid_file">此檔案不是系統可用的 emoji 字型。請選擇最多 128 MB 且包含彩色 emoji 的 .ttf 字型。</string>
     <string name="themestore_emoji_error_not_installed">請先安裝自訂 Emoji 字型。</string>
@@ -162,33 +162,33 @@
     <!-- Signal icons -->
     <string name="themestore_signal_title">訊號圖示樣式</string>
     <string name="themestore_signal_current">Current signal icons</string>
-    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi 圖示樣式</string>
     <string name="themestore_wifi_current">Current Wi-Fi icons</string>
-    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">圖示包</string>
     <string name="themestore_iconpack_current">Current icon pack</string>
-    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
     <!-- Battery styles -->
     <string name="themestore_battery_title">Battery icon theme</string>
     <string name="themestore_battery_current">Current battery icon</string>
-    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">充電動畫</string>
     <string name="themestore_charging_current">Current charging animation</string>
-    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
     <!-- Back gestures -->
     <string name="themestore_backgesture_title">Back gesture arrow style</string>
     <string name="themestore_backgesture_current">Current arrow style</string>
-    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- UDFPS icons -->
     <string name="themestore_udfps_icon_title">Fingerprint icon</string>
     <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
-    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">Fingerprint animation</string>
     <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from Synkaeon\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
 </resources>

@@ -132,7 +132,7 @@
         <item quantity="one">%1$d emoji-készlet lecserélve az alkalmazás-adatokban. A letölthető hangulatjeleket használó alkalmazások mostantól a rendszer hangulatjeleire váltanak vissza. </item>
         <item quantity="other">%1$d emoji-készlet lecserélve az alkalmazás-adatokban. A letölthető hangulatjeleket használó alkalmazások mostantól a rendszer hangulatjeleire váltanak vissza. </item>
     </plurals>
-    <string name="themestore_emoji_footer">Az emojistílusok a crDroid tématárából töltődnek le, és az eszközön tárolódnak, így újbóli letöltés nélkül válthat közöttük. Lehetősége van saját, legfeljebb 128 MB méretű .ttf formátumú emojibetűtípus hozzáadására is – például egy emojikat tartalmazó Magisk-modulból (system/fonts/NotoColorEmoji.ttf). Ha egy betűtípusból hiányoznak bizonyos emojik, azok a rendszer alapértelmezett emojikészletéből jelennek meg.</string>
+    <string name="themestore_emoji_footer">Az emojistílusok a Synkaeon tématárából töltődnek le, és az eszközön tárolódnak, így újbóli letöltés nélkül válthat közöttük. Lehetősége van saját, legfeljebb 128 MB méretű .ttf formátumú emojibetűtípus hozzáadására is – például egy emojikat tartalmazó Magisk-modulból (system/fonts/NotoColorEmoji.ttf). Ha egy betűtípusból hiányoznak bizonyos emojik, azok a rendszer alapértelmezett emojikészletéből jelennek meg.</string>
     <string name="themestore_emoji_error_title">Nem cserélhetőle az emoji</string>
     <string name="themestore_emoji_error_invalid_file">Ez a fájl nem olyan emoji-típus, amelyet a rendszer használni tudna. Válasszon egy legfeljebb 128 MB méretű, színes hangulatjeleket tartalmazó .ttf betűtípust.</string>
     <string name="themestore_emoji_error_not_installed">Előbb telepítsen egy egyéni emoji-csomagot.</string>
@@ -164,33 +164,33 @@
     <!-- Signal icons -->
     <string name="themestore_signal_title">Térerőkijelzési-stílus</string>
     <string name="themestore_signal_current">Aktuális térerő ikonok</string>
-    <string name="themestore_signal_footer">A térerőikon-stílusok az állapotsorban és a gyorsbeállításokban megjelenő mobilhálózati térerőjelzőket módosítják. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – akár internetkapcsolat nélkül – telepítse. A már telepített stílusokat hosszan megérintve távolíthatja el.</string>
+    <string name="themestore_signal_footer">A térerőikon-stílusok az állapotsorban és a gyorsbeállításokban megjelenő mobilhálózati térerőjelzőket módosítják. Ezek a Synkaeon tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – akár internetkapcsolat nélkül – telepítse. A már telepített stílusokat hosszan megérintve távolíthatja el.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi-jelerősség-stílus</string>
     <string name="themestore_wifi_current">Aktuális Wi-Fi ikonok</string>
-    <string name="themestore_wifi_footer">A Wi-Fi ikonstílusok módosítják az állapotsorban és a gyorsbeállításokban megjelenő Wi-Fi-jelikonokat. Ezek a crDroid témagyűjteményéből származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – internetkapcsolat nélkül – telepítse. A már telepített stílusok eltávolításához tartsa hosszan lenyomva az adott elemet.</string>
+    <string name="themestore_wifi_footer">A Wi-Fi ikonstílusok módosítják az állapotsorban és a gyorsbeállításokban megjelenő Wi-Fi-jelikonokat. Ezek a Synkaeon témagyűjteményéből származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – internetkapcsolat nélkül – telepítse. A már telepített stílusok eltávolításához tartsa hosszan lenyomva az adott elemet.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Ikoncsomag</string>
     <string name="themestore_iconpack_current">Aktuális ikonkészlet</string>
-    <string name="themestore_iconpack_footer">Az ikoncsomagok módosítják a rendszerikonokat a gyorsbeállításokban, az állapotsoron és a Beállítások alkalmazásban. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. Érintse meg és tartsa lenyomva a telepített csomagot az eltávolításához.</string>
+    <string name="themestore_iconpack_footer">Az ikoncsomagok módosítják a rendszerikonokat a gyorsbeállításokban, az állapotsoron és a Beállítások alkalmazásban. Ezek a Synkaeon tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. Érintse meg és tartsa lenyomva a telepített csomagot az eltávolításához.</string>
     <!-- Battery styles -->
     <string name="themestore_battery_title">Akkumulátorikon-téma</string>
     <string name="themestore_battery_current">Aktuális akkumulátorikon</string>
-    <string name="themestore_battery_footer">Az akkumulátorikon-témák átrajzolják az állapotsorban látható akkumulátorikont. Ha aktivál egyet, az felülírja az állapotsor beállításaiban kiválasztott akkumulátorstílust. Ezek a témák a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A telepített témák eltávolításához tartsa hosszan lenyomva az adott témát.</string>
+    <string name="themestore_battery_footer">Az akkumulátorikon-témák átrajzolják az állapotsorban látható akkumulátorikont. Ha aktivál egyet, az felülírja az állapotsor beállításaiban kiválasztott akkumulátorstílust. Ezek a témák a Synkaeon tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A telepített témák eltávolításához tartsa hosszan lenyomva az adott témát.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Töltésanimáció</string>
     <string name="themestore_charging_current">Aktuális töltés animáció</string>
-    <string name="themestore_charging_footer">A töltési animációk akkor jelennek meg, amikor az eszköz töltőre kerül. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – internetkapcsolat nélkül – telepítse. Egy telepített animáció eltávolításához tartsa azt hosszan lenyomva.</string>
+    <string name="themestore_charging_footer">A töltési animációk akkor jelennek meg, amikor az eszköz töltőre kerül. Ezek a Synkaeon tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – internetkapcsolat nélkül – telepítse. Egy telepített animáció eltávolításához tartsa azt hosszan lenyomva.</string>
     <!-- Back gestures -->
     <string name="themestore_backgesture_title">Vissza-mozdulat nyílstílusa</string>
     <string name="themestore_backgesture_current">Aktuális nyílstílus</string>
-    <string name="themestore_backgesture_footer">A nyílstílusok határozzák meg, milyen nyíl jelenik meg, amikor a képernyő széléről befelé húzva visszalép. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A már telepített stílusokat hosszan megnyomva távolíthatja el.</string>
+    <string name="themestore_backgesture_footer">A nyílstílusok határozzák meg, milyen nyíl jelenik meg, amikor a képernyő széléről befelé húzva visszalép. Ezek a Synkaeon tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A már telepített stílusokat hosszan megnyomva távolíthatja el.</string>
     <!-- UDFPS icons -->
     <string name="themestore_udfps_icon_title">Ujjlenyomat ikon</string>
     <string name="themestore_udfps_icon_current">Aktuális ujjlenyomat ikon</string>
-    <string name="themestore_udfps_icon_footer">Az ujjlenyomat-ikonok a kijelzőbe épített ujjlenyomat-olvasó felett megjelenő ikont váltják fel. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. Egy telepített ikon eltávolításához tartsa azt hosszan lenyomva.</string>
+    <string name="themestore_udfps_icon_footer">Az ujjlenyomat-ikonok a kijelzőbe épített ujjlenyomat-olvasó felett megjelenő ikont váltják fel. Ezek a Synkaeon tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. Egy telepített ikon eltávolításához tartsa azt hosszan lenyomva.</string>
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">Ujjlenyomat animáció</string>
     <string name="themestore_udfps_animation_current">Aktuális ujjlenyomat animáció</string>
-    <string name="themestore_udfps_animation_footer">Az ujjlenyomat-animációk a kijelzőbe épített ujjlenyomat-olvasó körül jelennek meg, miközben az a lezárási képernyőn leolvassa az ujját. Töltsön le egy animációt az előnézet megtekintéséhez, majd koppintson az előnézetre a lejátszáshoz. Az animációk a crDroid tématárából származnak: telepítheti őket azonnal, vagy letöltheti későbbi telepítésre akár internetkapcsolat nélkül is. A már telepített animációkat hosszan megnyomva távolíthatja el.</string>
+    <string name="themestore_udfps_animation_footer">Az ujjlenyomat-animációk a kijelzőbe épített ujjlenyomat-olvasó körül jelennek meg, miközben az a lezárási képernyőn leolvassa az ujját. Töltsön le egy animációt az előnézet megtekintéséhez, majd koppintson az előnézetre a lejátszáshoz. Az animációk a Synkaeon tématárából származnak: telepítheti őket azonnal, vagy letöltheti későbbi telepítésre akár internetkapcsolat nélkül is. A már telepített animációkat hosszan megnyomva távolíthatja el.</string>
 </resources>

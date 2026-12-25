@@ -136,7 +136,7 @@
         <item quantity="many">W danych aplikacji zastąpiono czcionek emotikonów %1$d. Aplikacje korzystające z emotikonów do pobrania będą teraz wyświetlać emotikony systemowe.</item>
         <item quantity="other">W danych aplikacji zastąpiono czcionek emotikonów %1$d. Aplikacje korzystające z emotikonów do pobrania będą teraz wyświetlać emotikony systemowe.</item>
     </plurals>
-    <string name="themestore_emoji_footer">Style emotikonów są pobierane z repozytorium motywów crDroid i zapisywane na urządzeniu, dzięki czemu można przełączać się między nimi bez konieczności ponownego pobierania. Można również dodawać własną czcionkę emotikonów w formacie .ttf o rozmiarze do 128 MB, na przykład z modułu Magisk dla emotikonów (system/fonts/NotoColorEmoji.ttf). Emotikony, których brakuje w czcionce, nadal pochodzą z zestawu systemowego.</string>
+    <string name="themestore_emoji_footer">Style emotikonów są pobierane z repozytorium motywów Synkaeon i zapisywane na urządzeniu, dzięki czemu można przełączać się między nimi bez konieczności ponownego pobierania. Można również dodawać własną czcionkę emotikonów w formacie .ttf o rozmiarze do 128 MB, na przykład z modułu Magisk dla emotikonów (system/fonts/NotoColorEmoji.ttf). Emotikony, których brakuje w czcionce, nadal pochodzą z zestawu systemowego.</string>
     <string name="themestore_emoji_error_title">Nie można zmienić emotikony</string>
     <string name="themestore_emoji_error_invalid_file">Ten plik nie jest czcionką emotikony, z której może korzystać system. Wybierz czcionkę w formacie .ttf o rozmiarze nieprzekraczającym 128 MB, zawierającą kolorowe emotikony.</string>
     <string name="themestore_emoji_error_not_installed">Zainstaluj najpierw własną czcionkę emotikon.</string>
@@ -168,33 +168,33 @@
     <!-- Signal icons -->
     <string name="themestore_signal_title">Styl ikony sygnału</string>
     <string name="themestore_signal_current">Bieżące ikony sygnału</string>
-    <string name="themestore_signal_footer">Style ikon sygnału zmieniają wygląd pasków sieci komórkowej na pasku stanu i w panelu szybkich ustawień. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij go i przytrzymaj.</string>
+    <string name="themestore_signal_footer">Style ikon sygnału zmieniają wygląd pasków sieci komórkowej na pasku stanu i w panelu szybkich ustawień. Pochodzą one z repozytorium motywów Synkaeon: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij go i przytrzymaj.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Styl ikony WiFi</string>
     <string name="themestore_wifi_current">Bieżące ikony Wi-Fi</string>
-    <string name="themestore_wifi_footer">Style ikon Wi-Fi zmieniają wygląd ikon sygnału Wi-Fi na pasku stanu i w panelu szybkich ustawień. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij i przytrzymaj go.</string>
+    <string name="themestore_wifi_footer">Style ikon Wi-Fi zmieniają wygląd ikon sygnału Wi-Fi na pasku stanu i w panelu szybkich ustawień. Pochodzą one z repozytorium motywów Synkaeon: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij i przytrzymaj go.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Pakiet ikon</string>
     <string name="themestore_iconpack_current">Bieżący pakiet ikon</string>
-    <string name="themestore_iconpack_footer">Pakiety ikon zmieniają wygląd ikon systemowych w panelu szybkich ustawień, pasku stanu oraz w aplikacji Ustawienia. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany pakiet, dotknij i przytrzymaj go.</string>
+    <string name="themestore_iconpack_footer">Pakiety ikon zmieniają wygląd ikon systemowych w panelu szybkich ustawień, pasku stanu oraz w aplikacji Ustawienia. Pochodzą one z repozytorium motywów Synkaeon: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany pakiet, dotknij i przytrzymaj go.</string>
     <!-- Battery styles -->
     <string name="themestore_battery_title">Motyw ikony baterii</string>
     <string name="themestore_battery_current">Bieżąca ikona baterii</string>
-    <string name="themestore_battery_footer">Motywy ikony baterii zmieniają wygląd ikony baterii na pasku stanu. Po zastosowaniu motywu zastępuje on styl ikony baterii wybrany w ustawieniach paska stanu. Pochodzą one z repozytorium motywów crDroid: zainstaluj motyw od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany motyw, dotknij i przytrzymaj go.</string>
+    <string name="themestore_battery_footer">Motywy ikony baterii zmieniają wygląd ikony baterii na pasku stanu. Po zastosowaniu motywu zastępuje on styl ikony baterii wybrany w ustawieniach paska stanu. Pochodzą one z repozytorium motywów Synkaeon: zainstaluj motyw od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany motyw, dotknij i przytrzymaj go.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Animacja ładowania</string>
     <string name="themestore_charging_current">Bieżąca animacja ładowania</string>
-    <string name="themestore_charging_footer">Animacje ładowania są wyświetlane po podłączeniu urządzenia do zasilania. Pochodzą one z repozytorium motywów crDroid: zainstaluj jedną z nich od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij i przytrzymaj ją.</string>
+    <string name="themestore_charging_footer">Animacje ładowania są wyświetlane po podłączeniu urządzenia do zasilania. Pochodzą one z repozytorium motywów Synkaeon: zainstaluj jedną z nich od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij i przytrzymaj ją.</string>
     <!-- Back gestures -->
     <string name="themestore_backgesture_title">Styl strzałki gestu powrotu</string>
     <string name="themestore_backgesture_current">Bieżący styl strzałki</string>
-    <string name="themestore_backgesture_footer">Style strzałek zmieniają wygląd strzałki wyświetlanej podczas przesuwania palcem w tył od krawędzi ekranu. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij i przytrzymaj go.</string>
+    <string name="themestore_backgesture_footer">Style strzałek zmieniają wygląd strzałki wyświetlanej podczas przesuwania palcem w tył od krawędzi ekranu. Pochodzą one z repozytorium motywów Synkaeon: zainstaluj jeden od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij i przytrzymaj go.</string>
     <!-- UDFPS icons -->
     <string name="themestore_udfps_icon_title">Ikona odcisku palca</string>
     <string name="themestore_udfps_icon_current">Bieżąca ikona odcisku palca</string>
-    <string name="themestore_udfps_icon_footer">Ikony czytnika linii papilarnych zastępują ikonę wyświetlaną nad wbudowanym w wyświetlacz czytnikiem linii papilarnych. Pochodzą one z repozytorium motywów crDroid: zainstaluj jedną z nich od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną ikonę, dotknij i przytrzymaj ją.</string>
+    <string name="themestore_udfps_icon_footer">Ikony czytnika linii papilarnych zastępują ikonę wyświetlaną nad wbudowanym w wyświetlacz czytnikiem linii papilarnych. Pochodzą one z repozytorium motywów Synkaeon: zainstaluj jedną z nich od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną ikonę, dotknij i przytrzymaj ją.</string>
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">Animacja odcisku palca</string>
     <string name="themestore_udfps_animation_current">Bieżąca animacja odcisku palca</string>
-    <string name="themestore_udfps_animation_footer">Animacje odcisku palca wyświetlają się wokół wbudowanego w wyświetlacz czujnika linii papilarnych podczas skanowania palca na ekranie blokady. Pobierz animację, aby wyświetlić jej podgląd, a następnie dotknij podglądu, aby ją odtworzyć. Pochodzą one z repozytorium motywów crDroid: zainstaluj animację od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij ją i przytrzymaj.</string>
+    <string name="themestore_udfps_animation_footer">Animacje odcisku palca wyświetlają się wokół wbudowanego w wyświetlacz czujnika linii papilarnych podczas skanowania palca na ekranie blokady. Pobierz animację, aby wyświetlić jej podgląd, a następnie dotknij podglądu, aby ją odtworzyć. Pochodzą one z repozytorium motywów Synkaeon: zainstaluj animację od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij ją i przytrzymaj.</string>
 </resources>
